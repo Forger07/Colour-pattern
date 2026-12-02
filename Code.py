@@ -24,4 +24,4 @@ ax.axis("off")
 plt.savefig("pattern.png", facecolor="black", dpi=150)
 print("Saved pattern.png")
 print("Saved pattern.png")
-print("Saved pattern.png")
+
